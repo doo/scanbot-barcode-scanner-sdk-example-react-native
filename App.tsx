@@ -21,6 +21,7 @@ import { HomeScreen } from './src/screens/HomeScreen';
 import { BarcodeResultsScreen } from './src/screens/BarcodeResultsScreen';
 
 import ScanbotBarcodeSDK, { SdkConfiguration } from 'react-native-scanbot-barcode-scanner-sdk';
+import { licence } from './licence.ts';
 
 const Stack = createNativeStackNavigator();
 

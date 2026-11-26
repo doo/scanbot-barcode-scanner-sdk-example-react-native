@@ -15,6 +15,7 @@ import {
   useSingleScanningWithImageResults,
 } from '@hooks';
 import { FeatureHeader, FeatureItem, ScanbotLearnMore } from '@components';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 export function HomeScreen() {
   const navigation = useNavigation<PrimaryRouteNavigationProp>();
@@ -30,7 +31,7 @@ export function HomeScreen() {
   const onClearStorage = useCleanupStorage();
 
   return (
-    <View style={styles.container}>
+    <SafeAreaView edges={['bottom']} style={styles.container}>
       <ScrollView style={[styles.container]}>
         <View style={styles.featureContainer}>
           <FeatureHeader title={'Barcode Scanner'} />
@@ -67,11 +68,11 @@ export function HomeScreen() {
           <FeatureItem title={'Cleanup SDK storage'} onPress={onClearStorage} />
           <ScanbotLearnMore />
         </View>
+        <Text style={styles.copyrightLabel}>
+          Copyright {new Date().getFullYear()} Scanbot SDK GmbH. All rights reserved.
+        </Text>
       </ScrollView>
-      <Text style={styles.copyrightLabel}>
-        Copyright {new Date().getFullYear()} Scanbot SDK GmbH. All rights reserved.
-      </Text>
-    </View>
+    </SafeAreaView>
   );
 }
 
