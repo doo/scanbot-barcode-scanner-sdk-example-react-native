@@ -9,9 +9,7 @@
     "lint": " eslint --fix --ext .ts,.tsx .",
     "format": "prettier src --write",
     "start": "react-native start",
-    "clean": "npx react-native-clean-project",
-    "set-new-architecture": "sh set-architecture.sh --new",
-    "set-old-architecture": "sh set-architecture.sh --old"
+    "clean": "npx react-native-clean-project"
   },
   "dependencies": {
     "@react-native-documents/picker": "10.1.7",
