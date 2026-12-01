@@ -1,4 +1,3 @@
-// @Tag("Switch between the front and the back camera")
 import React, { useState } from 'react';
 import { Button } from 'react-native';
 import {
@@ -13,13 +12,17 @@ export default function BarcodeScanner() {
   return (
     <ScanbotBarcodeCameraView
       cameraConfig={{
-        // BACK is the default.
         cameraModule: cameraModule,
       }}
       onBarcodeScannerResult={(result: BarcodeItem[]) => {
         console.log(result);
       }}
-      contentContainerStyle={{ justifyContent: 'flex-end', alignItems: 'center', paddingBottom: 48 }}>
+      contentContainerStyle={{
+        justifyContent: 'flex-end',
+        alignItems: 'center',
+        paddingBottom: 48,
+      }}
+    >
       <Button
         title="Switch camera"
         onPress={() => setCameraModule(cameraModule === 'BACK' ? 'FRONT' : 'BACK')}
@@ -27,4 +30,3 @@ export default function BarcodeScanner() {
     </ScanbotBarcodeCameraView>
   );
 }
-// @EndTag("Switch between the front and the back camera")

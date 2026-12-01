@@ -1,4 +1,3 @@
-// @Tag("Place the camera view in a layout")
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 import { BarcodeItem, ScanbotBarcodeCameraView } from 'react-native-scanbot-barcode-scanner-sdk';
@@ -22,4 +21,3 @@ export default function BarcodeScanner() {
     </View>
   );
 }
-// @EndTag("Place the camera view in a layout")
