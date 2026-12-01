@@ -5,7 +5,7 @@ import {
   SaveImageOptions,
   ScanbotBarcode,
 } from 'react-native-scanbot-barcode-scanner-sdk';
-import { DocumentDirectoryPath } from 'react-native-fs';
+import { Dirs } from 'react-native-file-access';
 
 async function handleScanningResultWithImageRef() {
   // Start the barcode RTU UI with a configuration that returns image results
@@ -21,7 +21,7 @@ async function handleScanningResultWithImageRef() {
         // Check if sourceImage exists
         if (barcode.sourceImage !== null) {
           // Saves the stored image at path with the given options
-          const path = DocumentDirectoryPath + `/my_custom_path/my_file.jpg`;
+          const path = Dirs.DocumentDir + `/my_custom_path/my_file.jpg`;
           await barcode.sourceImage.saveImage(path, new SaveImageOptions());
           // Returns the stored image as base64.
           const base64Image = await barcode.sourceImage.encodeImage(new EncodeImageOptions());
