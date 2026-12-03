@@ -64,7 +64,7 @@ export function BarcodeResultsScreen() {
 
   if (results.length === 0) {
     return (
-      <SafeAreaView style={styles.container}>
+      <SafeAreaView style={styles.container} edges={['left', 'right', 'bottom']}>
         <Text style={styles.noBarcode}>No barcodes</Text>
       </SafeAreaView>
     );

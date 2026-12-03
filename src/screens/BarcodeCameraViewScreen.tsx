@@ -1,5 +1,6 @@
 import React, { useCallback, useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { StyleSheet } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { BarcodeCameraViewResult } from '@components';
 
 import {
@@ -25,9 +26,8 @@ export function BarcodeCameraViewScreen() {
   }, []);
 
   return (
-    <View style={styles.container}>
+    <SafeAreaView style={styles.container} edges={['bottom']}>
       <ScanbotBarcodeCameraView
-        style={styles.cameraViewContainer}
         finderConfig={{
           viewFinderEnabled: finderEnabled,
           overlayColor: '#000000A9',
@@ -43,16 +43,13 @@ export function BarcodeCameraViewScreen() {
         onFinderToggle={() => setFinderEnabled(!finderEnabled)}
         onFlashToggle={() => setFlashEnabled(!flashEnabled)}
       />
-    </View>
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-  },
-  cameraViewContainer: {
-    justifyContent: 'flex-end',
   },
   resultContainer: {
     flex: 0.75,
