@@ -2,12 +2,21 @@
   "originHash" : "a4db9c15799d8a59cf329af966cdaf75d744c0edf224c28462ec63494ff9c393",
   "pins" : [
     {
+      "identity" : "scanbot-barcode-scanner-sdk-ios-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/doo/scanbot-barcode-scanner-sdk-ios-spm",
+      "state" : {
+        "revision" : "a2666781b76034500cdfcf9688afb0aaca1a97e5",
+        "version" : "11.0.0-RC8"
+      }
+    },
+    {
       "identity" : "scanbot-barcode-sdk-native-wrapper-spm",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/doo/scanbot-barcode-sdk-native-wrapper-spm",
       "state" : {
-        "revision" : "67792d185de86521f00d66a59882411265b43312",
-        "version" : "10.0.12"
+        "revision" : "bb312377b174c3fae2fe821182be14f26a9047f2",
+        "version" : "11.0.0"
       }
     }
   ],
