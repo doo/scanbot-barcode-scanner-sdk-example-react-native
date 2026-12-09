@@ -11,6 +11,7 @@ export default function BarcodeScanner() {
   const [barcodeScannerConfiguration] = useState(
     new BarcodeScannerConfiguration({
       optimizedForOverlays: true,
+      lowLatencyTracking: true,
     }),
   );
 

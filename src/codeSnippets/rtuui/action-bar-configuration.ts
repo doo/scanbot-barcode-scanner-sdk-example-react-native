@@ -7,15 +7,15 @@ function configureActionBar() {
   // Configure the action bar.
 
   // Hide/show the flash button.
-  config.actionBar.flashButton.visible = true;
+  config.actionBar.torchButton.visible = true;
 
   // Configure the inactive state of the flash button.
-  config.actionBar.flashButton.backgroundColor = '#0000007A';
-  config.actionBar.flashButton.foregroundColor = '#FFFFFF';
+  config.actionBar.torchButton.backgroundColor = '#0000007A';
+  config.actionBar.torchButton.foregroundColor = '#FFFFFF';
 
   // Configure the active state of the flash button.
-  config.actionBar.flashButton.activeBackgroundColor = '#FFCE5C';
-  config.actionBar.flashButton.activeForegroundColor = '#000000';
+  config.actionBar.torchButton.activeBackgroundColor = '#FFCE5C';
+  config.actionBar.torchButton.activeForegroundColor = '#000000';
 
   // Hide/show the zoom button.
   config.actionBar.zoomButton.visible = true;
